@@ -1,0 +1,18 @@
+usuario = str ("escolha")
+senha =  str ("o seu")
+tentativas = 3
+
+while tentativas > 0 and tentativas  <=3:
+   u = input("digite o usuario:")
+   t = input("digite sua senha:")
+   if u == usuario and t == tentativas:
+    print("acesso liberado")
+    break
+
+   else:
+        tentativas -=1
+        print(f'senha ou usuario incorretos, você tem {tentativas}')
+       
+
+if tentativas == 0:
+    print("maximo de tentativas incorretas")
